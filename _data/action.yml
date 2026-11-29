@@ -1,8 +1,16 @@
 # Call to action, optional.
 # If the link is set, the call will appear as a button.
 
-text: Applications are closed
-link:
+text: See the projects
+link: /projects
+
+# Extra buttons shown next to the main one (only if the main link is set).
+# Entries without a link are hidden.
+extra_links:
+  - text: See the challenges
+    link: /challenges
+  - text: See the photos
+    link: https://drive.google.com/drive/folders/1WqiuSYnd2eGAJkbBR2WfUVFI0lMB-ucC?usp=sharing
 
 # If the website is given a `utm_source` URL parameter,
 # and this is enabled, the link will be given that same URL parameter

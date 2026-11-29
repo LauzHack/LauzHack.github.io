@@ -7,7 +7,7 @@ layout: default
        alt="{{ site.data.info.name }}">
   {{ site.data.info.date_and_location | markdownify }}
   {% if site.data.action.text %}
-    <p>
+    <p{% if site.data.action.link %} class="action-links"{% endif %}>
       {% if site.data.action.link %}
         <a id="action-link"
            class="tone-dark link-action"
@@ -25,6 +25,13 @@ layout: default
           }
         </script>
         {% endif %}
+        {% for extra in site.data.action.extra_links %}
+          {% if extra.link %}
+            <a class="tone-dark link-action"
+               href="{{ extra.link }}"
+               rel="noreferrer">{{ extra.text }}</a>
+          {% endif %}
+        {% endfor %}
       {% else %}
         {{ site.data.action.text | markdownify }}
       {% endif %}

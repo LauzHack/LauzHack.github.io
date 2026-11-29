@@ -180,6 +180,14 @@ td {
   min-height: 100vh;
 }
 
+/* Row of action links */
+.action-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2vh 2vw;
+}
+
 /* Action link, with trick to put a dark overlay */
 .link-action {
   padding: 0.1vh 2vw;
