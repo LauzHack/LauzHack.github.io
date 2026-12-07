@@ -7,6 +7,7 @@ layout: textual
 
 Our statutes are available [here](/pdf/statutes.pdf).
 
+(Previous versions: [2025 and older](/pdf/statutes_2025.pdf))
 
 # General Assemblies
 
