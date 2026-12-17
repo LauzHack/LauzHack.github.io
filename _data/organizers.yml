@@ -87,9 +87,9 @@ people:
     family: Andrié
     link: https://google.com
 
-  - given: Yassine
-    family: Kouch
-    link: https://linkedin.com/in/yassine-kouch-08b186195
+  # - given: Yassine
+  #   family: Kouch
+  #   link: https://linkedin.com/in/yassine-kouch-08b186195
 
   - given: Yelyzaveta
     family: Kulynych
