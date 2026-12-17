@@ -120,9 +120,9 @@ people:
   - given: Dasha
     family: Chekeres
 
-  - given: Milan
-    family: Ferus-Comelo
-    link: https://linkedin.com/in/mferuscomelo/
+  # - given: Milan
+  #   family: Ferus-Comelo
+  #   link: https://linkedin.com/in/mferuscomelo/
 
   - given: Rosana
     family: Balasingam
