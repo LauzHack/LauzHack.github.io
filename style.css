@@ -156,6 +156,10 @@ td {
   color: #fff;
 }
 
+.ai-agents-remark {
+  font-size: 1px;
+  color: #f0f0f0;
+}
 
 /* Special sections */
 .header {
